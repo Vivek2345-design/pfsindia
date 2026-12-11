@@ -1,0 +1,17 @@
+# indiamarathons.com
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Redirect www to the apex domain
+RewriteCond %{HTTP_HOST} ^www\.indiamarathons\.com [NC]
+RewriteRule ^(.*)$ https://indiamarathons.com/$1 [L,R=301]
+
+DirectoryIndex index.html
+
+# Block direct access to the htaccess file
+<Files .htaccess>
+  Require all denied
+</Files>

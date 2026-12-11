@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>indiamarathons | Marathons & Running Events Across India, co-presented by PFS India</title>
+  <meta name="description" content="indiamarathons is your guide to marathons, half marathons, 10Ks and fun runs across India. A co-brand with Perfect Fitness Solutions (pfsindia.in)." />
+  <link rel="canonical" href="https://indiamarathons.com/" />
+  <meta property="og:title" content="indiamarathons | Marathons & Running Events Across India" />
+  <meta property="og:description" content="Find marathons, half marathons, 10Ks and fun runs across India. Co-presented with PFS India." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://indiamarathons.com/" />
+  <meta name="theme-color" content="#EF4444" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #F8F9FA; color: #1a202c; }
+    .hero-gradient { background: linear-gradient(135deg, #111827 0%, #1F2937 55%, #7F1D1D 100%); }
+    .btn-primary { background-color: #EF4444; color: #fff; transition: background-color .3s, transform .3s; }
+    .btn-primary:hover { background-color: #DC2626; transform: translateY(-2px); }
+    .btn-ghost { border: 2px solid rgba(255,255,255,.7); color: #fff; transition: background-color .3s; }
+    .btn-ghost:hover { background-color: rgba(255,255,255,.12); }
+    .card-hover { transition: transform .3s, box-shadow .3s; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 25px -5px rgba(0,0,0,.12), 0 10px 10px -5px rgba(0,0,0,.05); }
+    .nav-link-hover { position: relative; transition: color .3s; }
+    .nav-link-hover::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -4px; left: 50%; transform: translateX(-50%); background-color: #EF4444; transition: width .3s; }
+    .nav-link-hover:hover::after { width: 60%; }
+    .cobrand-divider { width: 1px; height: 28px; background: #D1D5DB; }
+    details summary { list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-icon { transform: rotate(45deg); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Header with co-brand lockup -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <a href="#top" class="text-2xl font-black tracking-tight text-gray-900" aria-label="indiamarathons home">india<span class="text-red-500">marathons</span></a>
+        <span class="cobrand-divider hidden sm:block" aria-hidden="true"></span>
+        <a href="https://pfsindia.in" target="_blank" rel="noopener" class="hidden sm:flex items-center gap-2 text-xs text-gray-500 leading-tight">
+          <span>in association with</span>
+          <img src="https://profitsports.in/images/pfs-color.png" alt="PFS India logo" class="h-8 w-auto">
+        </a>
+      </div>
+      <button id="nav-toggle" class="lg:hidden text-gray-800 focus:outline-none" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+      <div id="nav-menu" class="hidden lg:flex lg:items-center lg:space-x-6">
+        <a href="#upcoming" class="text-gray-700 nav-link-hover font-medium">Calendar</a>
+        <a href="#recent" class="text-gray-700 nav-link-hover font-medium">Recent Races</a>
+        <a href="#distances" class="text-gray-700 nav-link-hover font-medium">Distances</a>
+        <a href="#coach" class="text-gray-700 nav-link-hover font-medium">Training</a>
+        <a href="#faq" class="text-gray-700 nav-link-hover font-medium">FAQ</a>
+        <a href="https://pfsindia.in/events.html" target="_blank" rel="noopener" class="btn-primary rounded-full px-5 py-2.5 font-semibold ml-2">Register</a>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 border-t border-gray-200">
+      <a href="#upcoming" class="block py-2 text-gray-700 font-medium">Calendar</a>
+      <a href="#recent" class="block py-2 text-gray-700 font-medium">Recent Races</a>
+      <a href="#distances" class="block py-2 text-gray-700 font-medium">Distances</a>
+      <a href="#coach" class="block py-2 text-gray-700 font-medium">Training</a>
+      <a href="#faq" class="block py-2 text-gray-700 font-medium">FAQ</a>
+      <a href="https://pfsindia.in/events.html" target="_blank" rel="noopener" class="block mt-2 text-center btn-primary rounded-full px-5 py-2.5 font-semibold">Register</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero-gradient text-white py-20 md:py-28">
+      <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6 text-center md:text-left">
+          <p class="inline-block text-sm font-semibold uppercase tracking-widest text-red-300">Marathons &amp; Running Events · India</p>
+          <h1 class="text-4xl md:text-6xl font-black leading-tight">Find your next start line.</h1>
+          <p class="text-lg md:text-xl text-gray-200 max-w-xl mx-auto md:mx-0">
+            Marathons, half marathons, 10Ks and fun runs across India, all in one place. Co-presented with
+            <a href="https://pfsindia.in" target="_blank" rel="noopener" class="underline decoration-red-400 underline-offset-4 hover:text-white">PFS India</a>.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-2">
+            <a href="#upcoming" class="btn-primary rounded-full px-8 py-3.5 font-bold text-lg shadow-lg">See the Calendar</a>
+            <a href="https://pfsindia.in/coaching.html" target="_blank" rel="noopener" class="btn-ghost rounded-full px-8 py-3.5 font-bold text-lg">Get Coaching</a>
+          </div>
+        </div>
+        <div class="hidden md:block">
+          <img src="images/Morni.jpg" alt="Runners at a race" class="rounded-3xl shadow-2xl w-full object-cover aspect-[4/3]" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming -->
+    <section id="upcoming" class="py-20 bg-white scroll-mt-24">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Upcoming Races</h2>
+          <p class="text-gray-600 mt-3">Dates and registration links, updated as events are confirmed.</p>
+        </div>
+        <div id="upcoming-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        <div id="upcoming-empty" class="hidden text-center bg-gray-50 border border-dashed border-gray-300 rounded-2xl p-10 max-w-2xl mx-auto">
+          <i class="fa-regular fa-calendar text-4xl text-red-500 mb-4"></i>
+          <h3 class="text-xl font-bold text-gray-900">The next calendar is being confirmed</h3>
+          <p class="text-gray-600 mt-2">Check <a href="https://pfsindia.in/events.html" target="_blank" rel="noopener" class="text-red-600 font-semibold underline">pfsindia.in/events</a> for the latest registrations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent races -->
+    <section id="recent" class="py-20 bg-gray-50 scroll-mt-24">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Recent Races</h2>
+          <p class="text-gray-600 mt-3">Moments from events run with PFS India.</p>
+        </div>
+        <div id="recent-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- Distances -->
+    <section id="distances" class="py-20 bg-white scroll-mt-24">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Pick Your Distance</h2>
+          <p class="text-gray-600 mt-3">Whether it is your first 5K or your first marathon, there is a start line for you.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="card-hover bg-white border border-gray-200 rounded-2xl p-8 text-center">
+            <div class="text-red-500 text-3xl mb-3"><i class="fa-solid fa-person-running"></i></div>
+            <h3 class="text-xl font-bold">5K</h3>
+            <p class="text-gray-600 mt-2 text-sm">The perfect first race. Ideal for beginners and families.</p>
+          </div>
+          <div class="card-hover bg-white border border-gray-200 rounded-2xl p-8 text-center">
+            <div class="text-red-500 text-3xl mb-3"><i class="fa-solid fa-stopwatch"></i></div>
+            <h3 class="text-xl font-bold">10K</h3>
+            <p class="text-gray-600 mt-2 text-sm">A step up in distance, and a step up in confidence.</p>
+          </div>
+          <div class="card-hover bg-white border border-gray-200 rounded-2xl p-8 text-center">
+            <div class="text-red-500 text-3xl mb-3"><i class="fa-solid fa-road"></i></div>
+            <h3 class="text-xl font-bold">Half Marathon</h3>
+            <p class="text-gray-600 mt-2 text-sm">21.1 km. Where serious training starts to pay off.</p>
+          </div>
+          <div class="card-hover bg-white border border-gray-200 rounded-2xl p-8 text-center">
+            <div class="text-red-500 text-3xl mb-3"><i class="fa-solid fa-flag-checkered"></i></div>
+            <h3 class="text-xl font-bold">Marathon</h3>
+            <p class="text-gray-600 mt-2 text-sm">42.2 km. The ultimate test, planned and paced with care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Co-brand strip -->
+    <section class="py-16 bg-gray-900 text-white">
+      <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+        <div class="flex items-center gap-6">
+          <img src="https://profitsports.in/images/pfs-color.png" alt="PFS India logo" class="h-14 w-auto bg-white rounded-lg p-2">
+          <div>
+            <p class="text-sm text-gray-400 uppercase tracking-widest">Co-brand partner</p>
+            <p class="text-xl font-bold">Perfect Fitness Solutions Pvt Ltd</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-3 justify-center">
+          <a href="https://pfsindia.in/events.html" target="_blank" rel="noopener" class="btn-primary rounded-full px-6 py-3 font-semibold">Browse PFS Events</a>
+          <a href="https://pfsindia.in/coaching.html" target="_blank" rel="noopener" class="btn-ghost rounded-full px-6 py-3 font-semibold">Coaching</a>
+          <a href="https://pfsindia.in/corporate.html" target="_blank" rel="noopener" class="btn-ghost rounded-full px-6 py-3 font-semibold">Corporate Wellness</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coach -->
+    <section id="coach" class="py-20 bg-white scroll-mt-24">
+      <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img src="images/coach.jpg" alt="Coach Ravinder" class="rounded-3xl shadow-xl w-full object-cover aspect-[4/5]"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x750/fee2e2/ef4444?text=Coach+Ravinder';">
+        </div>
+        <div class="space-y-5">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Train with Coach Ravinder</h2>
+          <p class="text-gray-700 text-lg">Race day is the reward. The training is where the work happens. Coach Ravinder brings structured plans, honest feedback, and a community that keeps you showing up.</p>
+          <ul class="space-y-3 text-gray-700">
+            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-red-500 mt-1"></i> Beginner to marathon training plans</li>
+            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-red-500 mt-1"></i> Pacing, nutrition and recovery guidance</li>
+            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-red-500 mt-1"></i> Corporate and group running programmes</li>
+          </ul>
+          <a href="https://pfsindia.in/coaching.html" target="_blank" rel="noopener" class="btn-primary inline-block rounded-full px-8 py-3.5 font-bold shadow-lg">Start Coaching</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 bg-gray-50 scroll-mt-24">
+      <div class="container mx-auto px-6 max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-12">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+          <details class="bg-white rounded-xl border border-gray-200 p-6">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-gray-900">What is indiamarathons? <span class="faq-icon text-red-500 text-2xl transition-transform">+</span></summary>
+            <p class="text-gray-600 mt-3">indiamarathons is a running and marathon event guide for India, co-branded with Perfect Fitness Solutions Pvt Ltd (PFS India). It lists races and links you to registration.</p>
+          </details>
+          <details class="bg-white rounded-xl border border-gray-200 p-6">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-gray-900">Where do I register? <span class="faq-icon text-red-500 text-2xl transition-transform">+</span></summary>
+            <p class="text-gray-600 mt-3">Registration for PFS India events is handled on <a href="https://pfsindia.in/events.html" target="_blank" rel="noopener" class="text-red-600 underline">pfsindia.in</a>. Each race card links to its own registration page.</p>
+          </details>
+          <details class="bg-white rounded-xl border border-gray-200 p-6">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-gray-900">I am a beginner. Which race should I pick? <span class="faq-icon text-red-500 text-2xl transition-transform">+</span></summary>
+            <p class="text-gray-600 mt-3">Start with a 5K or 10K. Once you can run comfortably for the full distance, a half marathon is a good next step. Coaching can help you plan the jump.</p>
+          </details>
+          <details class="bg-white rounded-xl border border-gray-200 p-6">
+            <summary class="flex justify-between items-center cursor-pointer font-semibold text-gray-900">Can I get coaching before a race? <span class="faq-icon text-red-500 text-2xl transition-transform">+</span></summary>
+            <p class="text-gray-600 mt-3">Yes. PFS India offers coaching programmes. Visit <a href="https://pfsindia.in/coaching.html" target="_blank" rel="noopener" class="text-red-600 underline">the coaching page</a> to get in touch.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="container mx-auto px-6 grid md:grid-cols-3 gap-10">
+      <div>
+        <p class="text-2xl font-black text-white">india<span class="text-red-500">marathons</span></p>
+        <p class="mt-3 text-sm">Marathons and running events across India.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-3">Co-presented with</p>
+        <a href="https://pfsindia.in" target="_blank" rel="noopener" class="flex items-center gap-3">
+          <img src="https://profitsports.in/images/pfs-color.png" alt="PFS India logo" class="h-10 w-auto bg-white rounded p-1">
+          <span class="text-sm">Perfect Fitness Solutions Pvt Ltd<br><span class="text-gray-500">pfsindia.in</span></span>
+        </a>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-3">Explore</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#upcoming" class="hover:text-white">Calendar</a></li>
+          <li><a href="#recent" class="hover:text-white">Recent Races</a></li>
+          <li><a href="https://pfsindia.in/coaching.html" target="_blank" rel="noopener" class="hover:text-white">Coaching</a></li>
+          <li><a href="https://pfsindia.in/corporate.html" target="_blank" rel="noopener" class="hover:text-white">Corporate Wellness</a></li>
+          <li><a href="https://pfsindia.in/stories.html" target="_blank" rel="noopener" class="hover:text-white">Stories</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container mx-auto px-6 mt-10 pt-6 border-t border-gray-800 text-xs text-center">
+      &copy; <span id="year"></span> indiamarathons. A co-brand of Perfect Fitness Solutions Pvt Ltd.
+    </div>
+  </footer>
+
+  <script src="js/events.js"></script>
+  <script>
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden') === false;
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Render races from js/events.js
+    const data = window.INDIA_MARATHON_EVENTS || { upcoming: [], recent: [] };
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const fmtDate = d => {
+      if (!d) return '';
+      const dt = new Date(d + (d.length === 10 ? 'T00:00:00' : ''));
+      return d.length === 4 ? d : dt.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    };
+
+    function card(e, showRegister) {
+      const meta = [fmtDate(e.date), e.city].filter(Boolean).map(esc).join(' · ');
+      const dists = (e.distances || []).map(d => `<span class="text-xs font-semibold bg-red-50 text-red-600 rounded-full px-3 py-1">${esc(d)}</span>`).join(' ');
+      const btn = showRegister
+        ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" class="btn-primary inline-block rounded-full px-5 py-2.5 font-semibold text-sm mt-4">Register</a>`
+        : `<a href="${esc(e.url)}" target="_blank" rel="noopener" class="inline-block text-red-600 font-semibold text-sm mt-4 hover:underline">View on pfsindia.in &rarr;</a>`;
+      const img = e.image
+        ? `<img src="${esc(e.image)}" alt="${esc(e.name)}" loading="lazy" class="h-48 w-full object-cover">`
+        : `<div class="h-48 w-full bg-gradient-to-br from-gray-800 to-red-700"></div>`;
+      return `<article class="card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+        ${img}
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900">${esc(e.name)}</h3>
+          ${meta ? `<p class="text-sm text-gray-500 mt-1">${meta}</p>` : ''}
+          ${dists ? `<div class="flex flex-wrap gap-2 mt-4">${dists}</div>` : ''}
+          ${btn}
+        </div>
+      </article>`;
+    }
+
+    const upGrid = document.getElementById('upcoming-grid');
+    if (data.upcoming.length) {
+      upGrid.innerHTML = data.upcoming.map(e => card(e, true)).join('');
+    } else {
+      document.getElementById('upcoming-empty').classList.remove('hidden');
+    }
+    document.getElementById('recent-grid').innerHTML = data.recent.map(e => card(e, false)).join('');
+  </script>
+</body>
+</html>
